@@ -1,0 +1,29 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* mail_branding
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 09:35+0000\n"
+"PO-Revision-Date: 2026-12-17 09:35+0000\n"
+"Last-Translator: \n"
+"Language-Team: Dutch\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: mail_branding
+#. odoo-javascript
+#: code:addons/mail_branding/static/src/js/notification_permission_service.esm.js:0
+msgid "CURQ will not send notifications on this device."
+msgstr "CURQ zal geen meldingen versturen op dit apparaat."
+
+#. module: mail_branding
+#. odoo-javascript
+#: code:addons/mail_branding/static/src/js/notification_permission_service.esm.js:0
+msgid "CURQ will send notifications on this device!"
+msgstr "CURQ zal meldingen versturen op dit apparaat!"

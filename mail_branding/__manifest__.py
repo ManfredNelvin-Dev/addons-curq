@@ -13,6 +13,7 @@
     "assets": {
         "web.assets_backend": [
             "mail_branding/static/src/js/install_notification.esm.js",
+            "mail_branding/static/src/js/notification_permission_service.esm.js",
         ],
     },
     "data": [
